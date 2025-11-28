@@ -1,0 +1,123 @@
+/* COLORS AND FONTS*/
+
+body {
+	background: rgb(246, 244, 240);
+	color: rgb(50, 50, 50);
+	font-family: helvetica;
+	font-size: 16px;
+}
+h1, h2, h3 {
+	font-family: courier;
+}
+h1 {
+	color: rgb(46, 80, 119);
+	font-size: 32px;
+}
+h2 {
+	color: rgb(51, 68, 67);
+	font-size: 24px;
+	font-weight: 800;
+}
+a {
+	text-decoration: none;
+	color: rgb(87, 171, 179);
+	transition: color 0.3s;
+	font-weight: 800;
+	font-size: 22px;
+}
+a:hover {
+	color: black;
+	text-decoration: none;
+}
+
+
+ul {
+	color: rgb(51, 68, 67);
+}
+
+/* custom design with class */
+.container {
+	width: 700px;
+	margin: 40px auto;
+	padding: 60px;
+}
+.card-white {
+	background-color: white;
+	padding: 60px;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+	border-radius: 15px;
+	margin: 40px 0px;
+	text-align: center;
+}
+#img-oval {
+	border-radius: 50%;
+	border: 5px solid rgb(87, 171, 179);
+}
+.btn-blue {
+	background-color: rgb(87, 171, 179);
+	color: white;
+	padding: 10px 5px;
+	border-radius: 15px;
+}
+.btn-blue:hover {
+	background-color: rgb(207, 75, 0);
+	color: white;
+}
+.list-inline {
+	list-style: none;
+	padding: 0px;
+}
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+.list-inline i {
+	font-size: 50px;
+	color: rgb(230, 230, 230);
+}
+.list-inline i:hover {
+	color: rgb(207, 75, 0);
+}
+
+/* design adjustment with id */
+
+#header p {
+	margin-top: 30px;
+	margin-bottom: 40px;
+}
+
+
+
+
+
+@media (max-width: 720px) {
+	.container {
+		width: 500px;
+	}
+}
+
+@media (max-width: 500px) {
+	.container {
+		width: 400px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
